@@ -1,0 +1,52 @@
+{
+ "task": "cfd_1d",
+ "arm": "baseline",
+ "backbone": "fno",
+ "seed": 1,
+ "epochs": 10,
+ "recipe": "experiments/fixed_step/recipe.py:baseline",
+ "recipe_phases": 1,
+ "trainer": "run.train_staged",
+ "dataset_cache": "dataset_cache/cfd_1d",
+ "epoch_seconds": [
+  0.654203470912762,
+  0.2829867859836668,
+  0.27755328302737325,
+  0.26962012599688023,
+  0.26228523603640497,
+  0.2628944260068238,
+  0.26259373303037137,
+  0.262593041989021,
+  0.262619522982277,
+  0.26691631390713155
+ ],
+ "median_seconds": 0.2628944260068238,
+ "min_seconds": 0.26228523603640497,
+ "max_seconds": 0.2829867859836668,
+ "summary_epochs": "2..10",
+ "batch_size": 16,
+ "batches_per_epoch": 50,
+ "n_params": 3229315,
+ "gpu_name": "NVIDIA A100-SXM4-40GB",
+ "gpu_shared": false,
+ "gpu_before": {
+  "utilization_pct": 0.0,
+  "memory_used_mb": 0.0,
+  "other_processes": []
+ },
+ "gpu_other_processes_after": [],
+ "peak_gpu_mem_mb": 3130.49365234375,
+ "gpu_mem_before_first_epoch_mb": 2866.6396484375,
+ "torch_version": "2.11.0+cu128",
+ "cuda_alloc_conf": null,
+ "trainer_args": {
+  "n_epochs": 10,
+  "lr": 0.0005,
+  "batch_size": 16,
+  "bpe": 50,
+  "val_every": 10,
+  "val_horizon": 50,
+  "substeps": 1,
+  "mode": "fixed"
+ }
+}

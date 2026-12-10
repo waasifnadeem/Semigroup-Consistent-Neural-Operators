@@ -1,0 +1,52 @@
+{
+ "task": "diff_react_2d",
+ "arm": "baseline_delta",
+ "backbone": "fno",
+ "seed": 1,
+ "epochs": 10,
+ "recipe": "experiments/step_conditioned/recipe.py:baseline",
+ "recipe_phases": 1,
+ "trainer": "run.train_staged",
+ "dataset_cache": "dataset_cache/diff_react_2d",
+ "epoch_seconds": [
+  1.1142165439669043,
+  0.700586908031255,
+  0.7005658090347424,
+  0.7003036109963432,
+  0.7003087509656325,
+  0.701257434906438,
+  0.7008634870871902,
+  0.7007921109907329,
+  0.7007027820218354,
+  0.7010180311044678
+ ],
+ "median_seconds": 0.7007027820218354,
+ "min_seconds": 0.7003036109963432,
+ "max_seconds": 0.701257434906438,
+ "summary_epochs": "2..10",
+ "batch_size": 8,
+ "batches_per_epoch": 50,
+ "n_params": 13132674,
+ "gpu_name": "NVIDIA A100-SXM4-40GB",
+ "gpu_shared": false,
+ "gpu_before": {
+  "utilization_pct": 0.0,
+  "memory_used_mb": 0.0,
+  "other_processes": []
+ },
+ "gpu_other_processes_after": [],
+ "peak_gpu_mem_mb": 8529.24755859375,
+ "gpu_mem_before_first_epoch_mb": 7726.1982421875,
+ "torch_version": "2.11.0+cu128",
+ "cuda_alloc_conf": null,
+ "trainer_args": {
+  "n_epochs": 10,
+  "lr": 0.0005,
+  "batch_size": 8,
+  "bpe": 50,
+  "val_every": 10,
+  "val_horizon": 50,
+  "substeps": 1,
+  "mode": "step"
+ }
+}
